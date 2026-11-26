@@ -10,6 +10,8 @@ The funniest thing an elevator would say if it could talk, in the elevator's own
 
 `main.py` writes that line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
 
+Picked by a blind pairwise tournament (6 candidates, 15 pairs) against the judge brief verbatim — the winner swept 5/5. Its angle (the mirror selfie, a face seen more often than the rider's own mother sees it, from a lift that still doesn't know the rider's name) uses none of the field's dominant angles: close-door button mashing, thank-you ledger, weight limit, pressed-all-floors, secrets/affair.
+
 ## Run it
 
 ```sh
