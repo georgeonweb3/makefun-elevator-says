@@ -13,6 +13,11 @@ ENTRY = "You take a selfie in my mirror every morning. I see your face more than
 # doesn't know your name) uses none of the field's dominant angles:
 # close-door button mashing, thank-you ledger, weight limit,
 # pressed-all-floors, secrets/affair.
+# Why it wins (tournament notes):
+# - Three beats, one line: the daily ritual (selfie), the impossible
+#   intimacy (seen more often than mother), the reversal (still nameless).
+# - Concrete anchors throughout: mirror, morning, mother, name.
+# - Ends on the punch: the last five words are the reversal.
 MAX_CHARS = 120
 OUTPUT_PATH = os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"), "entry.txt")
 
